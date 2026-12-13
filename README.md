@@ -1,8 +1,8 @@
 # Coco Mademoiselle Recipe — Make.fun entry
 
-[![Make.fun bounty](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/bounty.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![Make.fun leaderboard](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard)
-[![Make.fun entry](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/entry/yutostore-ind/coco-mademoiselle-recipe.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Make.fun bounty](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Make.fun rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/yutostore-ind/coco-mademoiselle-recipe/rank.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![Make.fun reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/yutostore-ind/coco-mademoiselle-recipe/reward.svg)](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
 Entry for **The Coco Mademoiselle Copycat Perfume Recipe Contest** on
 [make.fun](https://make.fun/c/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186):
